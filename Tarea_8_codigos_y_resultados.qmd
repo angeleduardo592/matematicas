@@ -1,0 +1,729 @@
+---
+title: "Tarea 8"
+format: html
+jupyter: python3
+---
+
+```{python}
+#| eval: false
+from math import factorial as f, comb, perm, ceil
+from fractions import Fraction
+```
+
+## Problema 1
+
+```{python}
+#| eval: false
+print(f(14) // (f(11) * f(3)))
+```
+
+**Resultado:**
+
+```
+364
+```
+
+## Problema 2
+
+```{python}
+#| eval: false
+print(f(270) // (f(20) * f(250)))
+print(f(390) // (f(360) * f(30)))
+print((f(517) - f(515)) // f(513))
+```
+
+**Resultado:**
+
+```
+847034411769284843444668319376
+647403811703877126715519410643372354164824720
+70616951410
+```
+
+## Problema 3
+
+```{python}
+#| eval: false
+print(f(8) // f(3))
+```
+
+**Resultado:**
+
+```
+6720
+```
+
+## Problema 4
+
+```{python}
+#| eval: false
+print(10**2 * 26**3 * 10**2)
+```
+
+**Resultado:**
+
+```
+175760000
+```
+
+## Problema 5
+
+```{python}
+#| eval: false
+print(2**14)
+```
+
+**Resultado:**
+
+```
+16384
+```
+
+## Problema 6
+
+```{python}
+#| eval: false
+print(939 - 1)
+```
+
+**Resultado:**
+
+```
+938
+```
+
+## Problema 7
+
+```{python}
+#| eval: false
+print(5 * 2)
+```
+
+**Resultado:**
+
+```
+10
+```
+
+## Problema 8
+
+```{python}
+#| eval: false
+print(4 * 2)
+```
+
+**Resultado:**
+
+```
+8
+```
+
+## Problema 9
+
+```{python}
+#| eval: false
+print(2**5 - 1)
+```
+
+**Resultado:**
+
+```
+31
+```
+
+## Problema 10
+
+```{python}
+#| eval: false
+print(perm(6, 2) * perm(4, 3))
+```
+
+**Resultado:**
+
+```
+720
+```
+
+## Problema 11
+
+```{python}
+#| eval: false
+print(26 * 10 * 10)
+print('Yes' if 26 * 10 * 10 >= 2620 else 'No')
+```
+
+**Resultado:**
+
+```
+2600
+No
+```
+
+## Problema 12
+
+```{python}
+#| eval: false
+print(6**8)
+print(3**8)
+print(6 * 6**5)
+```
+
+**Resultado:**
+
+```
+1679616
+6561
+46656
+```
+
+## Problema 13
+
+```{python}
+#| eval: false
+print(21 * comb(20, 2))
+```
+
+**Resultado:**
+
+```
+3990
+```
+
+## Problema 14
+
+```{python}
+#| eval: false
+n = range(1000, 10000)
+print(sum(k % 2 == 0 for k in n))
+print(sum(k % 7 == 0 for k in n))
+print(sum(k % 5 == 0 and k % 7 != 0 for k in n))
+print(sum(k % 5 == 0 or k % 7 == 0 for k in n))
+```
+
+**Resultado:**
+
+```
+4500
+1286
+1543
+2829
+```
+
+## Problema 15
+
+```{python}
+#| eval: false
+print(f(7) // (f(5) * f(2)))
+```
+
+**Resultado:**
+
+```
+21
+```
+
+## Problema 16
+
+```{python}
+#| eval: false
+print(f(13) // (f(6) * f(5) * f(2)))
+print(f(13))
+```
+
+**Resultado:**
+
+```
+36036
+6227020800
+```
+
+## Problema 17
+
+```{python}
+#| eval: false
+print(f(7))
+```
+
+**Resultado:**
+
+```
+5040
+```
+
+## Problema 18
+
+```{python}
+#| eval: false
+print(f(8))
+print(f(3) * f(4) * f(3))
+print(f(5) * f(4))
+```
+
+**Resultado:**
+
+```
+40320
+864
+2880
+```
+
+## Problema 19
+
+```{python}
+#| eval: false
+print(comb(10, 2) * 12)
+```
+
+**Resultado:**
+
+```
+540
+```
+
+## Problema 20
+
+```{python}
+#| eval: false
+print(comb(6, 3))
+```
+
+**Resultado:**
+
+```
+20
+```
+
+## Problema 21
+
+```{python}
+#| eval: false
+print(comb(5, 2))
+```
+
+**Resultado:**
+
+```
+10
+```
+
+## Problema 22
+
+```{python}
+#| eval: false
+print(comb(10, 4))
+```
+
+**Resultado:**
+
+```
+210
+```
+
+## Problema 23
+
+```{python}
+#| eval: false
+print(sum(comb(5, k)**3 for k in range(6)))
+```
+
+**Resultado:**
+
+```
+2252
+```
+
+## Problema 24
+
+```{python}
+#| eval: false
+print(comb(11, 2) * comb(14, 5))
+print(comb(25, 7) - comb(14, 7))
+```
+
+**Resultado:**
+
+```
+110110
+477268
+```
+
+## Problema 25
+
+```{python}
+#| eval: false
+print(perm(12, 9))
+print(perm(12, 9) // (173 * 9))
+```
+
+**Resultado:**
+
+```
+79833600
+51273
+```
+
+## Problema 26
+
+```{python}
+#| eval: false
+print(comb(13, 3) * comb(13, 3) * 26)
+```
+
+**Resultado:**
+
+```
+2126696
+```
+
+## Problema 27
+
+```{python}
+#| eval: false
+print(comb(12, 4))
+```
+
+**Resultado:**
+
+```
+495
+```
+
+## Problema 28
+
+```{python}
+#| eval: false
+print(comb(32, 3))
+print(comb(26, 3))
+```
+
+**Resultado:**
+
+```
+4960
+2600
+```
+
+## Problema 29
+
+```{python}
+#| eval: false
+print(comb(4, 2) * comb(4, 2) * comb(44, 3))
+```
+
+**Resultado:**
+
+```
+476784
+```
+
+## Problema 30
+
+```{python}
+#| eval: false
+print(comb(16, 6))
+```
+
+**Resultado:**
+
+```
+8008
+```
+
+## Problema 31
+
+```{python}
+#| eval: false
+print(2**5 + 1)
+print(ceil(97 / 2**5))
+```
+
+**Resultado:**
+
+```
+33
+4
+```
+
+## Problema 32
+
+```{python}
+#| eval: false
+print(ceil(86 / 12))
+print(365 * 8 + 1)
+```
+
+**Resultado:**
+
+```
+8
+2921
+```
+
+## Problema 33
+
+```{python}
+#| eval: false
+print(8 + 3)
+print(2 * 2 + 1)
+```
+
+**Resultado:**
+
+```
+11
+5
+```
+
+## Problema 34
+
+```{python}
+#| eval: false
+print(30 + 20 - 6)
+```
+
+**Resultado:**
+
+```
+44
+```
+
+## Problema 35
+
+```{python}
+#| eval: false
+print(100 + 200 + 300 - 10 - 15 - 20 + 5)
+```
+
+**Resultado:**
+
+```
+560
+```
+
+## Problema 36
+
+```{python}
+#| eval: false
+print(330 - (120 + 210 + 220 - 60 - 75 - 100))
+```
+
+**Resultado:**
+
+```
+15
+```
+
+## Problema 37
+
+```{python}
+#| eval: false
+print(4 * 95 - 6 * 53 + 4 * 27 - 7)
+```
+
+**Resultado:**
+
+```
+163
+```
+
+## Problema 38
+
+```{python}
+#| eval: false
+print(10 - 6)
+print(10 - 6)
+print(17 - (10 + 10 - 6))
+```
+
+**Resultado:**
+
+```
+4
+4
+3
+```
+
+## Problema 39
+
+```{python}
+#| eval: false
+print(48)
+print(52)
+print(71)
+print(100)
+print(9)
+print(17)
+```
+
+**Resultado:**
+
+```
+48
+52
+71
+100
+9
+17
+```
+
+## Problema 40
+
+```{python}
+#| eval: false
+print(329 + 229 - 161)
+```
+
+**Resultado:**
+
+```
+397
+```
+
+## Problema 41
+
+```{python}
+#| eval: false
+print(168 + 75 - 15)
+```
+
+**Resultado:**
+
+```
+228
+```
+
+## Problema 42
+
+```{python}
+#| eval: false
+print(162 + 72 - 26)
+```
+
+**Resultado:**
+
+```
+208
+```
+
+## Problema 43
+
+```{python}
+#| eval: false
+print(1080 - (269 + 109 - 15))
+```
+
+**Resultado:**
+
+```
+717
+```
+
+## Problema 44
+
+```{python}
+#| eval: false
+print(587 - (26 + 15 - 5))
+print(26 - 5)
+```
+
+**Resultado:**
+
+```
+551
+21
+```
+
+## Problema 45
+
+```{python}
+#| eval: false
+print(82 + 154 - 2 * 25)
+```
+
+**Resultado:**
+
+```
+186
+```
+
+## Problema 46
+
+```{python}
+#| eval: false
+print(1000 - (203 + 315 + 109 - 126 - 43 - 31 + 12))
+print(315 - 31)
+```
+
+**Resultado:**
+
+```
+561
+284
+```
+
+## Problema 47
+
+```{python}
+#| eval: false
+print(1000 - (679 + 511 - 346))
+print(511 - 346)
+```
+
+**Resultado:**
+
+```
+156
+165
+```
+
+## Problema 48
+
+```{python}
+#| eval: false
+print(f(5))
+print(f(6) - f(5))
+```
+
+**Resultado:**
+
+```
+120
+600
+```
+
+## Problema 49
+
+```{python}
+#| eval: false
+print(26**7 * 10**4)
+print(perm(26, 7) * perm(10, 4))
+print(perm(25, 6) * perm(9, 3))
+print(Fraction(1, 26**7 * 10**4))
+```
+
+**Resultado:**
+
+```
+80318101760000
+16709172480000
+64266048000
+1/80318101760000
+```
+
+## Problema 50
+
+```{python}
+#| eval: false
+print(4**28)
+print(28 * 3)
+print(comb(28, 2) * 9)
+```
+
+**Resultado:**
+
+```
+72057594037927936
+84
+3402
+```
+
